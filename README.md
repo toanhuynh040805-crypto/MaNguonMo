@@ -277,3 +277,7 @@ php artisan serve
 ## Trợ lý mua sắm OpenShop
 
 Đã tích hợp chatbot với dữ liệu MySQL, gợi ý giá/tồn kho, so sánh, tra cứu đơn riêng tư. Không cần API key để sử dụng chế độ nội bộ; Gemini là tùy chọn. Đóng gói InfinityFree tự động ở GitHub Actions. Xem docs/CHATBOT.md và docs/HOSTING_INFINITYFREE.md.
+
+## Trợ lý mua sắm OpenShop
+
+Đã tích hợp chatbot với dữ liệu MySQL, gợi ý giá/tồn kho, so sánh, tra cứu đơn riêng tư. Không cần API key để sử dụng chế độ nội bộ; Gemini là tùy chọn. Đóng gói InfinityFree tự động ở GitHub Actions. Xem docs/CHATBOT.md và docs/HOSTING_INFINITYFREE.md.
